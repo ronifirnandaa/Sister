@@ -1,0 +1,12 @@
+main.py → jalankan server & daftar semua routes.
+config/ → konfigurasi database.
+models/ → definisi tabel database.
+routes/ → Menyimpan endpoint API.
+    Endpoint Utama:
+     - POST /api/reports: Lapor barang (body: {type: "lost/found", description, photoUrl, location}).
+     - GET /api/reports: Daftar laporan (filter: lost/found).
+     - GET /api/reports/:id: Detail laporan.
+     - PUT /api/reports/:id: Update laporan (misalnya status “claimed”).
+schemas/ → Memvalidasi data request dan response.
+crud/ → Menyimpan logika CRUD yang berinteraksi langsung dengan database.
+utils/ → untuk menyimpan fungsi tambahan.
